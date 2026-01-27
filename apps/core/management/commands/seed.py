@@ -66,7 +66,6 @@ class Command(BaseCommand):
         self.stdout.write(self.style.SUCCESS("Seeding completed successfully!"))
 
     # -------- Helpers --------
-
     def generate_phone(self):
         return "09" + "".join([str(random.randint(0, 9)) for _ in range(9)])
 
@@ -77,7 +76,6 @@ class Command(BaseCommand):
                 return code
 
     # -------- Clear --------
-
     def clear_db(self):
         if not settings.DEBUG:
             self.stdout.write(
@@ -120,7 +118,6 @@ class Command(BaseCommand):
         )
 
     # -------- Reset --------
-
     def reset_database(self):
         self.stdout.write("Resetting database...")
 
@@ -143,7 +140,6 @@ class Command(BaseCommand):
 
 
     # -------- Users --------
-
     def create_users(self, count):
         self.stdout.write(f"Creating {count} users...")
 
@@ -159,7 +155,6 @@ class Command(BaseCommand):
             )
 
     # -------- Companies --------
-
     def create_companies(self, count):
         self.stdout.write(f"Creating {count} companies...")
 
@@ -172,7 +167,6 @@ class Command(BaseCommand):
             )
 
     # -------- Shops & Products --------
-
     def create_shops(self, count):
         self.stdout.write(f"Creating {count} shops...")
 
@@ -194,7 +188,6 @@ class Command(BaseCommand):
                 )
 
     # -------- Contracts --------
-
     def create_contracts(self):
         self.stdout.write("Creating company-shop contracts...")
 
@@ -212,7 +205,6 @@ class Command(BaseCommand):
                 )
 
     # -------- Employees --------
-
     def create_employees(self):
         self.stdout.write("Creating employees...")
 
@@ -228,7 +220,6 @@ class Command(BaseCommand):
             )
 
     # -------- Wallets --------
-
     def create_wallets(self):
         self.stdout.write("Creating wallets...")
 
@@ -241,7 +232,6 @@ class Command(BaseCommand):
             )
 
     # -------- Orders --------
-
     def create_orders(self, count):
         self.stdout.write(f"Creating {count} orders...")
 
